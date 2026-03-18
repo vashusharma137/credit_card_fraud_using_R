@@ -1,0 +1,11 @@
+.Rhistory
+.RData
+.Rproj.user
+.Ruserdata
+__pycache__/
+*.RData
+*.rds
+.DS_Store
+analysis_from_report.html
+docs/
+creditcard.csv
