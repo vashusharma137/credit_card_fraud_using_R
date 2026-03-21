@@ -145,6 +145,7 @@ Although Logistic Regression provides a baseline solution, handling class imbala
 
 * Vishal Sharma (2023UCM2321)
 * Shatrughan (2023UCM2386)
+* Kawal Yadav (2023UCM2373)
 
 ---
 
